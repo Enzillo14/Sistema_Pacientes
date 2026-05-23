@@ -1,0 +1,6 @@
+from .paciente_repository import PacienteRepository
+from .medico_repository import MedicoRepository
+from .cita_repository import CitaRepository
+from .medicamento_repository import MedicamentoRepository
+from .receta_repository import RecetaRepository
+from .usuario_repository import UsuarioRepository
